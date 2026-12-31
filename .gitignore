@@ -2,6 +2,7 @@
 # Keep recordings, private annotations, generated assets and results local.
 *
 !/.gitignore
+!/LICENSE
 !/README.md
 !/verify.py
 !/demo.mp4

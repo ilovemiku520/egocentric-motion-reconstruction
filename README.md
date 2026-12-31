@@ -38,6 +38,12 @@ With matching inputs and toe annotations, omit `--check-only` to run the upstrea
 | `drawer.csv` | 9 | 30 Hz frame, two (x, y) pairs per eye for the outer lip endpoints |
 | `handle.csv` | 6 | 30 Hz frame, x and y of the visible corner in each eye, then the outer edge angle in degrees from downward vertical, positive toward image left |
 
+## License
+
+The original code and documentation in this repository are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 defines the exclusion for Anthropic and related parties.
+
+The license excludes the demo video and the underlying recording. Third-party components and materials retain their own licenses, listed below.
+
 ## Credits
 
 The [AvatarPoser notice](source/licenses/AvatarPoser-MIT.txt), [Apache 2.0 terms](source/licenses/Apache-2.0.txt) and [WebXR generic hand notice](viewer/assets/LICENSE.md) are retained for their respective components. The viewer uses the [WebXR generic hand](https://github.com/immersive-web/webxr-input-profiles/tree/f4992299601614adbfefd398dc8e281556bb7444/packages/assets/profiles/generic-hand). The finger priors used [Arete Robotics Stereo Hands Sample](https://huggingface.co/datasets/arete-robotics/stereo-hands-sample/tree/33ab9703587b8575290472b21429f6e4f54284bf), derived from [Humanola Inc.](https://huggingface.co/datasets/humanola-inc/egocentric-sample) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These terms apply to their respective materials and do not grant rights to the recording or demo.
