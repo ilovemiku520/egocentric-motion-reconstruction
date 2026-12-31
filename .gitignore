@@ -4,6 +4,7 @@
 !/.gitignore
 !/LICENSE
 !/README.md
+!/README.en.md
 !/verify.py
 !/demo.mp4
 !/source/
