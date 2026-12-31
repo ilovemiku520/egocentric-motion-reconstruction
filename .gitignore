@@ -1,0 +1,25 @@
+# Track source, documentation, notices and the one reviewed demo.
+# Keep recordings, private annotations, generated assets and results local.
+*
+!/.gitignore
+!/README.md
+!/verify.py
+!/demo.mp4
+!/source/
+!/source/**/
+!/source/**/*.py
+!/source/*-requirements.txt
+!/source/licenses/*.txt
+!/viewer/
+!/viewer/**/
+!/viewer/**/*.py
+!/viewer/requirements.txt
+!/viewer/assets/LICENSE.md
+**/__pycache__/
+**/.venv/
+**/venv/
+**/private/
+**/data/
+**/results/
+**/weights/
+**/cache/
